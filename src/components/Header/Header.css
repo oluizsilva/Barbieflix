@@ -1,0 +1,30 @@
+.header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #F1DFDD;
+  height: 80px;
+  width: 100%;
+}
+
+.logo{
+  margin-top: 10px;
+  width: 150px;
+  height: 130px;
+  
+}
+
+.search-container{
+  width: 100%;
+  flex: 1;
+  display: flex;
+  justify-content: center; /* centraliza dentro do espaço */
+  
+}
+
+.search-input{
+  border-radius: 30px;
+  border-style: none;
+  width: 20%;
+  height: 25px;
+}
